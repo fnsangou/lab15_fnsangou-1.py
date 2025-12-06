@@ -75,3 +75,18 @@ plt.axis("equal")
 plt.grid(True)
 
 plt.show()
+ 
+
+
+# ---- SECTION 2: Sine Wave ---- #
+
+plt.figure(figsize=(6, 5))
+
+x = np.linspace(0, 10, 500)
+y = np.sin(x)
+
+plt.plot(x, y, color="red", linewidth=3, linestyle="--")
+plt.title("Sine Wave", fontsize=14)
+plt.grid(True)
+
+plt.show()
