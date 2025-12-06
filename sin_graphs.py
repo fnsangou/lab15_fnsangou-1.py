@@ -107,3 +107,18 @@ plt.axis("equal")
 plt.grid(True)
 
 plt.show()
+import numpy as np
+import matplotlib.pyplot as plt
+
+# ---- SECTION 4: sin(h)/h ---- #
+
+plt.figure(figsize=(6, 5))
+
+h = np.linspace(-10, 10, 500)
+y_sinc = np.sinc(h / np.pi)
+
+plt.plot(h, y_sinc, color="purple", linewidth=3)
+plt.title("sin(h)/h", fontsize=14)
+plt.grid(True)
+
+plt.show()
