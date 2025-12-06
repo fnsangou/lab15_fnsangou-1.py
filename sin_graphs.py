@@ -90,3 +90,20 @@ plt.title("Sine Wave", fontsize=14)
 plt.grid(True)
 
 plt.show()
+
+
+# ---- SECTION 3: Spiral ---- #
+
+plt.figure(figsize=(6, 5))
+
+t = np.linspace(0, 6 * np.pi, 500)
+r = t
+x_spiral = r * np.cos(t)
+y_spiral = r * np.sin(t)
+
+plt.plot(x_spiral, y_spiral, color="green", linewidth=3)
+plt.title("Spiral", fontsize=14)
+plt.axis("equal")
+plt.grid(True)
+
+plt.show()
